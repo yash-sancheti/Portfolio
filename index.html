@@ -24,6 +24,17 @@
     .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}.cursor{display:inline-block;width:8px;height:1em;background:var(--accent);vertical-align:-.08em;margin-left:3px;animation:blink 1s step-end infinite}@keyframes blink{50%{opacity:0}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.cursor{animation:none}}
     @media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:28px}.hero-side{max-width:520px}.skill-grid{grid-template-columns:repeat(2,1fr)}.timeline-item{grid-template-columns:145px 1fr}.contact-box{grid-template-columns:1fr}.contact-links{max-width:500px}.stats{grid-template-columns:repeat(2,1fr);row-gap:18px}.stat:nth-child(2){border:0}}
     @media(max-width:620px){.wrap{width:min(var(--max),calc(100% - 32px))}.nav{height:64px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:64px;left:0;right:0;background:#0d1013;border-bottom:1px solid var(--line);padding:18px 20px 22px;flex-direction:column;align-items:flex-start;gap:17px}.navlinks.open{display:flex}.nav-cta{display:inline-block}.hero{padding:70px 0 60px}.hero-desc{font-size:15px}.hero-grid{gap:22px}section{padding:66px 0}.section-head{display:block}.section-intro{margin-top:14px}.skill-grid,.project-grid,.tools-grid,.certs{grid-template-columns:1fr}.timeline-item{grid-template-columns:1fr;gap:9px;padding:22px 0}.timeline-date{margin-bottom:0}.contact-box{padding:27px 22px}.stats{gap:8px}.stat{padding:6px 12px}.stat strong{font-size:15px}.stat span{font-size:10px}.project-foot{align-items:flex-start;flex-direction:column}.footer-inner{flex-direction:column;gap:8px}}
+  /* Fix arrow positioning only for CSM project card */
+.csm-project .project-foot a::after {
+    content: none !important;
+    display: none !important;
+}
+
+.csm-project .project-foot a {
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+}
   </style>
 </head>
 <body>
@@ -201,7 +212,7 @@
 
 
       <!-- Project 2: CSM Request Management -->
-      <article class="project-card reveal">
+      <article class="project-card reveal csm-project">
         <div class="project-top">
           <div class="mono">CSM · ITSM · AUTOMATION</div>
           <h3>CSM Request Management Integration</h3>
