@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ServiceNow Developer portfolio — ITSM, ITOM, CSM, Service Portal and platform development." />
+  <title>Your Name | ServiceNow Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root{--bg:#0b0d10;--panel:#12161b;--panel2:#171c22;--text:#f3f5f7;--muted:#98a2ad;--line:#283039;--accent:#62e6b5;--accent2:#7ab8ff;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}.mono,.eyebrow,.tag,.nav a,.section-index{font-family:"DM Mono",monospace}.mono{letter-spacing:.01em}.eyebrow{font-size:12px;color:var(--accent);letter-spacing:.12em;text-transform:uppercase}.muted{color:var(--muted)}
+    header{position:sticky;top:0;z-index:50;background:rgba(11,13,16,.82);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.07)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.04em;font-size:18px}.brand span{color:var(--accent)}.navlinks{display:flex;align-items:center;gap:25px}.navlinks a{font-size:12px;color:#bdc6cf;transition:.2s}.navlinks a:hover{color:var(--accent)}.nav-cta{padding:9px 14px;border:1px solid var(--accent);border-radius:7px;color:var(--accent)!important}.menu-btn{display:none;background:none;border:1px solid var(--line);color:white;border-radius:7px;padding:8px 11px}
+    .hero{padding:100px 0 80px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;right:-170px;top:-120px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(98,230,181,.10),transparent 66%);pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:55px;align-items:center}.availability{display:inline-flex;align-items:center;gap:9px;border:1px solid #25352f;border-radius:100px;padding:7px 12px;color:#b8c5bf;font-size:12px;margin-bottom:24px}.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent)}h1{font-size:clamp(46px,7.5vw,88px);letter-spacing:-.07em;line-height:1.03;margin:0 0 24px;font-weight:800}h1 .accent{color:var(--accent)}.hero-desc{font-size:17px;max-width:630px;color:#aab4bf}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 17px;border-radius:8px;font-weight:700;font-size:13px;border:1px solid var(--line);transition:transform .2s,border .2s,background .2s}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--accent);color:#07110c;border-color:var(--accent)}.btn-secondary:hover{border-color:var(--accent)}.hero-side{border:1px solid var(--line);background:linear-gradient(145deg,#151b20,#0e1115);padding:26px;border-radius:14px;position:relative}.hero-side:before{content:"SN";position:absolute;right:24px;top:14px;color:rgba(98,230,181,.08);font-size:90px;font-weight:800;letter-spacing:-.1em}.hero-side .mono{font-size:11px;color:var(--muted)}.hero-side h3{margin:8px 0 16px;font-size:20px}.stack{display:flex;flex-wrap:wrap;gap:8px}.chip{font-size:11px;border:1px solid #2c353d;border-radius:5px;padding:6px 9px;color:#d0d7de;background:#11161a}.side-stat{display:flex;justify-content:space-between;border-top:1px solid var(--line);margin-top:22px;padding-top:14px;color:var(--muted);font-size:12px}.side-stat strong{color:var(--accent);font-weight:600}
+    .quickstats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.stat{border-right:1px solid var(--line);padding:4px 20px}.stat:first-child{padding-left:0}.stat:last-child{border:0}.stat strong{font-size:17px;display:block}.stat span{font-size:11px;color:var(--muted);font-family:"DM Mono",monospace}
+    section{padding:92px 0}.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;margin-bottom:35px}.section-title{font-size:clamp(30px,4vw,44px);letter-spacing:-.055em;line-height:1.12;margin:8px 0 0}.section-intro{color:var(--muted);max-width:420px;font-size:14px}.section-index{color:#4f5b65;font-size:12px}
+    .skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill-card{padding:24px;border:1px solid var(--line);border-radius:12px;background:var(--panel);transition:.25s}.skill-card:hover{transform:translateY(-3px);border-color:#3c6153}.skill-icon{width:42px;height:42px;border:1px solid #29443a;border-radius:10px;display:grid;place-items:center;color:var(--accent);font-size:18px;margin-bottom:17px;background:#101b17}.skill-card h3{font-size:17px;margin:0 0 8px}.skill-card p{font-size:13px;color:var(--muted);margin:0 0 17px}.skill-card .stack{gap:6px}.skill-card .chip{font-size:10px}
+    .timeline{border-top:1px solid var(--line)}.timeline-item{display:grid;grid-template-columns:200px 1fr;gap:30px;padding:26px 0;border-bottom:1px solid var(--line)}.timeline-date{font-family:"DM Mono",monospace;font-size:12px;color:var(--accent)}.timeline-role{font-size:18px;font-weight:700}.timeline-company{font-size:13px;color:var(--muted);margin-top:4px}.timeline-content p{color:var(--muted);font-size:13px;margin:13px 0}.timeline-content ul{padding-left:18px;color:#b4bdc6;font-size:13px;margin:0}.timeline-content li{margin:5px 0}
+    .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.project-card{border:1px solid var(--line);border-radius:13px;overflow:hidden;background:var(--panel);transition:.25s}.project-card:hover{transform:translateY(-4px);border-color:#3b5c50}.project-top{padding:23px 23px 18px;min-height:170px;background:linear-gradient(135deg,#18211e,#13181d);border-bottom:1px solid var(--line);position:relative}.project-top .mono{font-size:11px;color:var(--accent)}.project-top h3{font-size:21px;letter-spacing:-.03em;margin:12px 0 7px}.project-top p{font-size:12px;color:var(--muted);max-width:430px}.project-body{padding:19px 23px 22px}.project-body p{color:#b1bbc4;font-size:13px;margin:0 0 15px}.project-foot{display:flex;justify-content:space-between;align-items:center;gap:15px}.project-foot .stack{gap:6px}.project-foot .chip{font-size:10px}.project-foot a{color:var(--accent);font-size:12px}.project-card .project-top:after{content:"↗";position:absolute;right:22px;top:19px;color:#4d6860;font-size:22px}
+    .tools-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.tools-box{border:1px solid var(--line);border-radius:12px;padding:23px;background:var(--panel)}.tools-box h3{margin:0 0 18px;font-size:16px}.tool-row{display:flex;justify-content:space-between;gap:15px;padding:11px 0;border-bottom:1px solid #222a30;font-size:13px}.tool-row:last-child{border:0}.tool-row span:last-child{font-family:"DM Mono",monospace;color:var(--muted);font-size:11px;text-align:right}
+    .certs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.cert{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:18px}.cert small{font-family:"DM Mono",monospace;color:var(--accent);font-size:10px}.cert h4{margin:8px 0 4px;font-size:14px}.cert p{margin:0;color:var(--muted);font-size:12px}
+    .contact-box{border:1px solid #294139;background:radial-gradient(circle at 90% 10%,rgba(98,230,181,.12),transparent 35%),#11171b;border-radius:16px;padding:45px;display:grid;grid-template-columns:1.3fr .7fr;gap:25px;align-items:center}.contact-box h2{font-size:clamp(35px,5vw,56px);letter-spacing:-.06em;line-height:1.08;margin:10px 0 15px}.contact-box p{color:var(--muted);max-width:540px;font-size:14px}.contact-links{display:flex;flex-direction:column;gap:10px}.contact-links a{padding:13px 15px;border:1px solid var(--line);border-radius:8px;font-size:13px;display:flex;justify-content:space-between;gap:12px}.contact-links a:hover{border-color:var(--accent);color:var(--accent)}footer{padding:25px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}.cursor{display:inline-block;width:8px;height:1em;background:var(--accent);vertical-align:-.08em;margin-left:3px;animation:blink 1s step-end infinite}@keyframes blink{50%{opacity:0}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.cursor{animation:none}}
+    @media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:28px}.hero-side{max-width:520px}.skill-grid{grid-template-columns:repeat(2,1fr)}.timeline-item{grid-template-columns:145px 1fr}.contact-box{grid-template-columns:1fr}.contact-links{max-width:500px}.stats{grid-template-columns:repeat(2,1fr);row-gap:18px}.stat:nth-child(2){border:0}}
+    @media(max-width:620px){.wrap{width:min(var(--max),calc(100% - 32px))}.nav{height:64px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:64px;left:0;right:0;background:#0d1013;border-bottom:1px solid var(--line);padding:18px 20px 22px;flex-direction:column;align-items:flex-start;gap:17px}.navlinks.open{display:flex}.nav-cta{display:inline-block}.hero{padding:70px 0 60px}.hero-desc{font-size:15px}.hero-grid{gap:22px}section{padding:66px 0}.section-head{display:block}.section-intro{margin-top:14px}.skill-grid,.project-grid,.tools-grid,.certs{grid-template-columns:1fr}.timeline-item{grid-template-columns:1fr;gap:9px;padding:22px 0}.timeline-date{margin-bottom:0}.contact-box{padding:27px 22px}.stats{gap:8px}.stat{padding:6px 12px}.stat strong{font-size:15px}.stat span{font-size:10px}.project-foot{align-items:flex-start;flex-direction:column}.footer-inner{flex-direction:column;gap:8px}}
+  </style>
+</head>
+<body>
+  <!-- QUICK PERSONALIZATION: replace Your Name, role/experience text, email, LinkedIn, GitHub, dates and project details below. -->
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home">YOUR<span>.</span>NAME</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+      <nav class="navlinks" id="navLinks">
+        <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#toolkit">Toolkit</a><a href="#contact" class="nav-cta">Contact ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div class="reveal">
+          <div class="availability"><span class="dot"></span> ServiceNow Developer · Open to connecting</div>
+          <div class="eyebrow">ITSM · ITOM · CSM · PORTALS</div>
+          <h1>I build better<br/>service experiences<br/><span class="accent">on ServiceNow.</span><span class="cursor"></span></h1>
+          <p class="hero-desc">Hi, I'm <strong>YOUR NAME</strong> — a ServiceNow Developer focused on turning business needs into streamlined workflows, practical automation, and intuitive experiences across the ServiceNow platform.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#projects">Explore my work ↓</a><a class="btn btn-secondary" href="#contact">Let's connect ↗</a></div>
+        </div>
+        <aside class="hero-side reveal">
+          <div class="mono">// core focus</div><h3>Platform capabilities</h3>
+          <div class="stack"><span class="chip">ITSM</span><span class="chip">ITOM</span><span class="chip">CSM</span><span class="chip">Service Portal</span><span class="chip">CMDB</span><span class="chip">Automation</span></div>
+          <div class="side-stat"><span>Experience</span><strong>3.5+ years <!-- edit this --> </strong></div>
+          <div class="side-stat"><span>Platform</span><strong>ServiceNow</strong></div>
+        </aside>
+      </div>
+    </section>
+
+    <div class="quickstats"><div class="wrap stats reveal">
+      <div class="stat"><strong>ITSM</strong><span>Service management</span></div><div class="stat"><strong>ITOM</strong><span>Operations & visibility</span></div><div class="stat"><strong>CSM</strong><span>Customer workflows</span></div><div class="stat"><strong>Portal</strong><span>UX & self-service</span></div>
+    </div></div>
+
+    <section id="about"><div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">01 / About me</div><h2 class="section-title">Connecting processes,<br/>people & platform.</h2></div><span class="section-index">PROFILE</span></div>
+      <p class="hero-desc reveal" style="max-width:820px">I work across ServiceNow development and administration, with experience supporting ITSM and ITOM capabilities, customer service workflows, and portal experiences. I enjoy understanding the problem behind a requirement, designing a maintainable solution, and making the platform easier for people to use.</p>
+      <p class="muted reveal" style="font-size:14px;max-width:820px">My work includes scripting, workflow customization, integrations, platform configuration, and building user-facing portal features. I value clean implementation, thoughtful user experience, and continuous learning.</p>
+    </div></section>
+
+    <section id="expertise"><div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">02 / Expertise</div><h2 class="section-title">What I work with.</h2></div><p class="section-intro">A mix of platform configuration, development, service operations, and experience design.</p></div>
+      <div class="skill-grid">
+        <article class="skill-card reveal"><div class="skill-icon">◈</div><h3>IT Service Management</h3><p>Configure and customize core service workflows to support service delivery and operational needs.</p><div class="stack"><span class="chip">Incident</span><span class="chip">Problem</span><span class="chip">Change</span><span class="chip">Request</span><span class="chip">Knowledge</span></div></article>
+        <article class="skill-card reveal"><div class="skill-icon">⌁</div><h3>IT Operations Management</h3><p>Work with visibility, discovery, infrastructure data, and operational workflows.</p><div class="stack"><span class="chip">Discovery</span><span class="chip">MID Server</span><span class="chip">CMDB</span><span class="chip">Service Mapping</span><span class="chip">Event Management</span></div></article>
+        <article class="skill-card reveal"><div class="skill-icon">◎</div><h3>Customer Service Management</h3><p>Support customer-facing processes and case experiences with configurable workflows.</p><div class="stack"><span class="chip">Case Management</span><span class="chip">Customer workflows</span><span class="chip">SLA</span><span class="chip">Automation</span></div></article>
+        <article class="skill-card reveal"><div class="skill-icon">▣</div><h3>Service Portal & UX</h3><p>Create and customize portal experiences, widgets, and user-facing actions.</p><div class="stack"><span class="chip">Service Portal</span><span class="chip">Widgets</span><span class="chip">AngularJS</span><span class="chip">HTML</span><span class="chip">CSS</span></div></article>
+        <article class="skill-card reveal"><div class="skill-icon">⌘</div><h3>Development & Scripting</h3><p>Build platform logic, client interactions, reusable server-side code, and automation.</p><div class="stack"><span class="chip">JavaScript</span><span class="chip">GlideRecord</span><span class="chip">GlideAjax</span><span class="chip">Business Rules</span><span class="chip">Script Includes</span></div></article>
+        <article class="skill-card reveal"><div class="skill-icon">⇄</div><h3>Integrations & Automation</h3><p>Connect systems and streamline repetitive tasks through integration and orchestration tools.</p><div class="stack"><span class="chip">REST API</span><span class="chip">REST Messages</span><span class="chip">IntegrationHub</span><span class="chip">Flow Designer</span><span class="chip">Orchestration</span></div></article>
+      </div>
+    </div></section>
+
+    <section id="experience"><div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">03 / Experience</div><h2 class="section-title">My professional journey.</h2></div><span class="section-index">CAREER</span></div>
+      <div class="timeline reveal">
+        <div class="timeline-item"><div class="timeline-date">[START DATE] — PRESENT</div><div class="timeline-content"><div class="timeline-role">ServiceNow Developer / Associate Consultant</div><div class="timeline-company">Infosys · [Location]</div><p>Customize this summary to match your role and projects. Sample responsibility areas:</p><ul><li>Develop and enhance ServiceNow functionality across ITSM, ITOM, CSM and portal solutions.</li><li>Configure and customize platform components based on business requirements.</li><li>Build scripts, client/server logic, catalog experiences, widgets and integrations.</li><li>Support platform upgrades, testing, troubleshooting and deployment activities.</li></ul></div></div>
+        <!-- Duplicate the timeline-item above if you want to list additional roles. -->
+      </div>
+    </div></section>
+
+    <section id="projects"><div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">04 / Selected work</div><h2 class="section-title">Things I've built<br/>and improved.</h2></div><p class="section-intro">Replace these sample cards with your actual project details. Avoid sharing confidential client or company information.</p></div>
+      <div class="project-grid">
+        <article class="project-card reveal"><div class="project-top"><div class="mono">PORTAL · UX · WORKFLOW</div><h3>RITM Escalation Experience</h3><p>A more direct and intuitive request escalation flow.</p></div><div class="project-body"><p>Custom portal action to let users escalate eligible catalog requests, with eligibility checks, persisted status, server-side handling, and notifications to relevant task assignees.</p><div class="project-foot"><div class="stack"><span class="chip">Service Portal</span><span class="chip">Widget</span><span class="chip">GlideAjax / Server</span></div><a href="#contact">Discuss ↗</a></div></div></article>
+        <article class="project-card reveal"><div class="project-top"><div class="mono">ITSM · NOTIFICATIONS · UX</div><h3>Incident Closure Feedback</h3><p>Reduce friction in collecting service feedback.</p></div><div class="project-body"><p>Design concept for a closure notification with a quick rating interaction and a path to capture customer satisfaction feedback through ServiceNow surveys.</p><div class="project-foot"><div class="stack"><span class="chip">Incident</span><span class="chip">Survey</span><span class="chip">Notifications</span></div><a href="#contact">Discuss ↗</a></div></div></article>
+        <article class="project-card reveal"><div class="project-top"><div class="mono">INTEGRATION · AUTOMATION</div><h3>Cross-instance Group Management</h3><p>Catalog-driven user and group operations.</p></div><div class="project-body"><p>Concept for a service catalog experience to add or remove users from ServiceNow groups across instances using secure API-driven integration and validation.</p><div class="project-foot"><div class="stack"><span class="chip">Catalog Item</span><span class="chip">REST</span><span class="chip">Integration</span></div><a href="#contact">Discuss ↗</a></div></div></article>
+        <article class="project-card reveal"><div class="project-top"><div class="mono">ITOM · CMDB · DISCOVERY</div><h3>Infrastructure Discovery</h3><p>Improve infrastructure visibility and data quality.</p></div><div class="project-body"><p>Add your hands-on Discovery, MID Server, CMDB, Service Mapping, event or operational work here—describe the challenge, your approach, and the outcome.</p><div class="project-foot"><div class="stack"><span class="chip">ITOM</span><span class="chip">Discovery</span><span class="chip">CMDB</span></div><a href="#contact">Discuss ↗</a></div></div></article>
+      </div>
+    </div></section>
+
+    <section id="toolkit"><div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">05 / Toolkit</div><h2 class="section-title">Tools & technologies.</h2></div><span class="section-index">TECH STACK</span></div>
+      <div class="tools-grid">
+        <div class="tools-box reveal"><h3>ServiceNow Platform</h3><div class="tool-row"><span>ITSM / CSM</span><span>Core workflows</span></div><div class="tool-row"><span>ITOM / CMDB</span><span>Discovery & data</span></div><div class="tool-row"><span>Service Portal</span><span>Widgets & UI</span></div><div class="tool-row"><span>Flow Designer</span><span>Automation</span></div><div class="tool-row"><span>IntegrationHub</span><span>Integrations</span></div></div>
+        <div class="tools-box reveal"><h3>Development</h3><div class="tool-row"><span>JavaScript</span><span>Platform scripting</span></div><div class="tool-row"><span>HTML / CSS</span><span>Portal UI</span></div><div class="tool-row"><span>AngularJS</span><span>Widget client</span></div><div class="tool-row"><span>REST APIs</span><span>System integration</span></div><div class="tool-row"><span>Git / GitHub</span><span>Version control</span></div></div>
+      </div>
+    </div></section>
+
+    <section id="certifications"><div class="wrap">
+      <div class="section-head reveal"><div><div class="eyebrow">06 / Learning</div><h2 class="section-title">Certifications & growth.</h2></div><p class="section-intro">List only certifications you have actually earned. Add training or in-progress items separately.</p></div>
+      <div class="certs"><article class="cert reveal"><small>CERTIFICATION</small><h4>[Certification name]</h4><p>[Issuing organization · Year]</p></article><article class="cert reveal"><small>CERTIFICATION</small><h4>[Certification name]</h4><p>[Issuing organization · Year]</p></article><article class="cert reveal"><small>LEARNING</small><h4>[Course / learning focus]</h4><p>[Platform or skill · In progress]</p></article></div>
+    </div></section>
+
+    <section id="contact"><div class="wrap"><div class="contact-box reveal"><div><div class="eyebrow">07 / Contact</div><h2>Let's make work<br/>flows work better.</h2><p>Interested in ServiceNow, platform development, workflow automation, or exchanging ideas? Reach out and let's connect.</p><a class="btn btn-primary" href="mailto:YOUR_EMAIL@example.com">Send me an email ↗</a></div><div class="contact-links"><a href="mailto:YOUR_EMAIL@example.com"><span>Email</span><span>↗</span></a><a href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="_blank" rel="noopener"><span>LinkedIn</span><span>↗</span></a><a href="https://github.com/YOUR-GITHUB" target="_blank" rel="noopener"><span>GitHub</span><span>↗</span></a></div></div></div></section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© <span id="year"></span> YOUR NAME · ServiceNow Developer</span><span class="mono">Designed & built with curiosity.</span></div></footer>
+  <script>
+    // Mobile navigation
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    menuBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => navLinks.classList.remove('open')));
+    // Reveal sections on scroll
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => { if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target);} });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+    // Current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
